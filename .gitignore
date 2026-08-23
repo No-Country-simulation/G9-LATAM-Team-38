@@ -32,7 +32,6 @@ wheels/
 *.egg
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -44,8 +43,6 @@ wheels/
 .claude/
 
 # Environment variables
-.env
-.env.local
 
 # OS
 .DS_Store
@@ -58,3 +55,8 @@ yarn-debug.log*
 yarn-error.log*
 .venv/
 venv/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules

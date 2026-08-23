@@ -16,6 +16,8 @@ from pydantic.alias_generators import to_camel
 
 from logging_utils import PiiSafeFormatter, exception_type
 
+import utils.transport
+import utils.session
 # --------------------------------------------------------------------------
 # Logging
 # --------------------------------------------------------------------------
